@@ -1,0 +1,17 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+target/
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+
+# Local credential files. The platform reads a credential only from its sealed keystore
+# (docs/how_to/load_a_venue_credential.md); a file like this must never be committed.
+.env*
+!.env.example
+
+# The documentation site: dependencies and build output are not the source.
+docs/node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
